@@ -1,0 +1,454 @@
+2025-09-01 12:00:00 error: Uncaught Exception: listen EADDRINUSE: address already in use :::3000
+2025-09-01 12:05:26 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3cf33fb9431sm14696532f8f.44 - gsmtp
+2025-09-01 12:05:49 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:05:49 error: Error getting leave request: Leave request not found
+2025-09-01 12:06:12 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:06:12 error: Error getting leave request: Leave request not found
+2025-09-01 12:12:07 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b6f4aa8a0sm231875725e9.12 - gsmtp
+2025-09-01 12:12:45 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d6cf485eb7sm3609723f8f.3 - gsmtp
+2025-09-01 12:12:57 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b66bbcf19sm139642455e9.4 - gsmtp
+2025-09-01 12:15:33 error: Uncaught Exception: listen EADDRINUSE: address already in use :::3000
+2025-09-01 12:22:26 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3cf276d204asm14742753f8f.24 - gsmtp
+2025-09-01 12:22:50 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d64ba4ff83sm4307514f8f.4 - gsmtp
+2025-09-01 12:49:33 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b7e8879cesm150685365e9.12 - gsmtp
+2025-09-01 12:49:54 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d21a32dbc5sm10201639f8f.11 - gsmtp
+2025-09-01 12:50:26 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:50:26 error: Error creating leave request: Database error
+2025-09-01 12:50:26 error: Error getting leave request: Leave request not found
+2025-09-01 12:50:26 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:50:26 error: Error getting employee leave requests: Database error
+2025-09-01 12:50:26 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:50:26 error: Error approving leave request: Leave request not found
+2025-09-01 12:50:26 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:50:26 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:50:26 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:50:26 error: Error creating leave request: Employee not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: User not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:50:26 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:50:26 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:50:26 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:50:26 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:55:21 error: Error creating leave request: Employee not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: User not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:55:21 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:55:21 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:55:21 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:55:21 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:55:29 error: Error creating leave request: Employee not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: User not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:55:29 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:55:29 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:55:29 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:55:29 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:57:06 error: Error creating leave request: Employee not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: User not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:57:06 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:57:06 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:58:00 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:58:00 error: Error creating leave request: Database error
+2025-09-01 12:58:00 error: Error getting leave request: Leave request not found
+2025-09-01 12:58:00 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:58:00 error: Error getting employee leave requests: Database error
+2025-09-01 12:58:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:58:00 error: Error approving leave request: Leave request not found
+2025-09-01 12:58:00 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:58:00 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:58:00 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:58:00 error: Error creating leave request: Employee not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: User not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:58:00 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:58:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: user.toJSON is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all users: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding employees by manager ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all users: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding employees by manager ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by employee ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by employee ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by status: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by status: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Authentication error: Test error
+2025-09-01 12:59:18 error: Error saving user: user.toJSON is not a function
+2025-09-01 12:59:18 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 12:59:18 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all users: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error saving test: Entity must have an ID
+2025-09-01 12:59:18 error: Error finding test by ID: ID is required to generate key
+2025-09-01 12:59:18 error: Error deleting test: ID is required to generate key
+2025-09-01 12:59:18 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:59:18 error: Error creating leave request: Database error
+2025-09-01 12:59:18 error: Error getting leave request: Leave request not found
+2025-09-01 12:59:18 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:59:18 error: Error getting employee leave requests: Database error
+2025-09-01 12:59:18 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:59:18 error: Error approving leave request: Leave request not found
+2025-09-01 12:59:18 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:59:18 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:59:18 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:59:18 error: Error creating leave request: Employee not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: User not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:59:18 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:59:18 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:59:18 error: Authentication error: Test error
+2025-09-01 13:00:20 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:00:20 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:00:20 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all users: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error saving test: Entity must have an ID
+2025-09-01 13:00:20 error: Error finding test by ID: ID is required
+2025-09-01 13:00:20 error: Error deleting test: ID is required
+2025-09-01 13:00:20 error: Error checking if test exists: ID is required
+2025-09-01 13:00:20 error: Error creating leave request: Employee not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: User not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:00:20 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:00:20 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:00:20 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:00:20 error: Error creating leave request: Database error
+2025-09-01 13:00:20 error: Error getting leave request: Leave request not found
+2025-09-01 13:00:20 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:00:20 error: Error getting employee leave requests: Database error
+2025-09-01 13:00:20 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:00:20 error: Error approving leave request: Leave request not found
+2025-09-01 13:00:20 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:00:20 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:00:20 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:00:20 error: Authentication error: Test error
+2025-09-01 13:00:52 error: Error saving test: Entity must have an ID
+2025-09-01 13:00:52 error: Error finding test by ID: ID is required
+2025-09-01 13:00:52 error: Error deleting test: ID is required
+2025-09-01 13:00:52 error: Error checking if test exists: ID is required
+2025-09-01 13:01:00 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:01:00 error: Error saving test: Entity must have an ID
+2025-09-01 13:01:00 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all users: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding test by ID: ID is required
+2025-09-01 13:01:00 error: Error deleting test: ID is required
+2025-09-01 13:01:00 error: Error checking if test exists: ID is required
+2025-09-01 13:01:00 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 13:01:01 error: Error creating leave request: Employee not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: User not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:01:01 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:01:01 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:01:01 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:01:01 error: Error creating leave request: Database error
+2025-09-01 13:01:01 error: Error getting leave request: Leave request not found
+2025-09-01 13:01:01 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:01:01 error: Error getting employee leave requests: Database error
+2025-09-01 13:01:01 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:01:01 error: Error approving leave request: Leave request not found
+2025-09-01 13:01:01 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:01:01 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:01:01 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:01:01 error: Authentication error: Test error
+2025-09-01 13:01:59 error: Error saving test: Entity must have an ID
+2025-09-01 13:01:59 error: Error finding test by ID: ID is required
+2025-09-01 13:01:59 error: Error deleting test: ID is required
+2025-09-01 13:01:59 error: Error checking if test exists: ID is required
+2025-09-01 13:02:50 error: Error saving test: Entity must have an ID
+2025-09-01 13:02:50 error: Error finding test by ID: ID is required
+2025-09-01 13:02:50 error: Error deleting test: ID is required
+2025-09-01 13:02:50 error: Error checking if test exists: ID is required
+2025-09-01 13:02:50 error: Error finding test by pattern: client.mGet is not a function
+2025-09-01 13:02:50 error: Error finding all tests: client.mGet is not a function
+2025-09-01 13:04:10 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:10 error: Error finding test by ID: ID is required
+2025-09-01 13:04:10 error: Error deleting test: ID is required
+2025-09-01 13:04:10 error: Error checking if test exists: ID is required
+2025-09-01 13:04:17 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:04:17 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:04:17 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:17 error: Error finding test by ID: ID is required
+2025-09-01 13:04:17 error: Error deleting test: ID is required
+2025-09-01 13:04:17 error: Error checking if test exists: ID is required
+2025-09-01 13:04:17 error: Error creating leave request: Employee not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: User not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:04:17 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:04:17 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:17 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:04:17 error: Error creating leave request: Database error
+2025-09-01 13:04:17 error: Error getting leave request: Leave request not found
+2025-09-01 13:04:17 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:04:17 error: Error getting employee leave requests: Database error
+2025-09-01 13:04:17 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:17 error: Error approving leave request: Leave request not found
+2025-09-01 13:04:17 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:04:17 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:04:17 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:04:17 error: Authentication error: Test error
+2025-09-01 13:04:33 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:04:33 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:04:33 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:04:33 error: Error creating leave request: Database error
+2025-09-01 13:04:33 error: Error getting leave request: Leave request not found
+2025-09-01 13:04:33 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:04:33 error: Error getting employee leave requests: Database error
+2025-09-01 13:04:33 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:33 error: Error approving leave request: Leave request not found
+2025-09-01 13:04:33 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:04:33 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:04:33 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:04:33 error: Error creating leave request: Employee not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: User not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:04:33 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:04:33 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:33 error: Authentication error: Test error
+2025-09-01 13:04:33 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:33 error: Error finding test by ID: ID is required
+2025-09-01 13:04:33 error: Error deleting test: ID is required
+2025-09-01 13:04:33 error: Error checking if test exists: ID is required
+2025-09-01 13:04:58 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:05:47 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:05:47 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:05:47 error: Error creating leave request: Employee not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: User not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:05:47 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:05:47 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:47 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:05:47 error: Error creating leave request: Database error
+2025-09-01 13:05:47 error: Error getting leave request: Leave request not found
+2025-09-01 13:05:47 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:05:47 error: Error getting employee leave requests: Database error
+2025-09-01 13:05:47 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:47 error: Error approving leave request: Leave request not found
+2025-09-01 13:05:47 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:05:47 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:05:47 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:05:47 error: Error saving test: Entity must have an ID
+2025-09-01 13:05:47 error: Error finding test by ID: ID is required
+2025-09-01 13:05:47 error: Error deleting test: ID is required
+2025-09-01 13:05:47 error: Error checking if test exists: ID is required
+2025-09-01 13:05:47 error: Authentication error: Test error
+2025-09-01 13:05:54 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:05:54 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:05:54 error: Error creating leave request: Employee not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: User not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:05:54 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:05:54 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:55 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:05:55 error: Error creating leave request: Database error
+2025-09-01 13:05:55 error: Error getting leave request: Leave request not found
+2025-09-01 13:05:55 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:05:55 error: Error getting employee leave requests: Database error
+2025-09-01 13:05:55 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:55 error: Error approving leave request: Leave request not found
+2025-09-01 13:05:55 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:05:55 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:05:55 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:05:55 error: Error saving test: Entity must have an ID
+2025-09-01 13:05:55 error: Error finding test by ID: ID is required
+2025-09-01 13:05:55 error: Error deleting test: ID is required
+2025-09-01 13:05:55 error: Error checking if test exists: ID is required
+2025-09-01 13:05:55 error: Authentication error: Test error
+2025-09-01 13:06:08 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:06:20 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:07:55 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:07:55 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:07:55 error: Error finding leave requests by status: Status is required
+2025-09-01 13:07:55 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:07:55 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:08:47 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:08:47 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:08:47 error: Error finding leave requests by status: Status is required
+2025-09-01 13:08:47 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:08:47 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:08:57 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:10:52 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:10:52 error: Error finding user by email: Email is required
+2025-09-01 13:10:52 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:00 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:11:00 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:11:00 error: Error finding user by email: Email is required
+2025-09-01 13:11:00 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:00 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:11:00 error: Error finding leave requests by status: Status is required
+2025-09-01 13:11:00 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:11:00 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:11:00 error: Error creating leave request: Employee not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: User not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:11:00 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:11:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:00 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:11:00 error: Error creating leave request: Database error
+2025-09-01 13:11:00 error: Error getting leave request: Leave request not found
+2025-09-01 13:11:00 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:11:00 error: Error getting employee leave requests: Database error
+2025-09-01 13:11:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:00 error: Error approving leave request: Leave request not found
+2025-09-01 13:11:00 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:11:00 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:11:00 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:11:01 error: Error saving test: Entity must have an ID
+2025-09-01 13:11:01 error: Error finding test by ID: ID is required
+2025-09-01 13:11:01 error: Error deleting test: ID is required
+2025-09-01 13:11:01 error: Error checking if test exists: ID is required
+2025-09-01 13:11:01 error: Authentication error: Test error
+2025-09-01 13:11:12 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:11:12 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:11:12 error: Error finding user by email: Email is required
+2025-09-01 13:11:12 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:12 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:11:12 error: Error finding leave requests by status: Status is required
+2025-09-01 13:11:12 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:11:12 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:11:12 error: Error creating leave request: Employee not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: User not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:11:12 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:11:12 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:12 error: Error saving test: Entity must have an ID
+2025-09-01 13:11:12 error: Error finding test by ID: ID is required
+2025-09-01 13:11:12 error: Error deleting test: ID is required
+2025-09-01 13:11:12 error: Error checking if test exists: ID is required
+2025-09-01 13:11:12 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:11:12 error: Error creating leave request: Database error
+2025-09-01 13:11:12 error: Error getting leave request: Leave request not found
+2025-09-01 13:11:12 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:11:12 error: Error getting employee leave requests: Database error
+2025-09-01 13:11:12 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:12 error: Error approving leave request: Leave request not found
+2025-09-01 13:11:12 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:11:12 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:11:12 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:11:12 error: Authentication error: Test error

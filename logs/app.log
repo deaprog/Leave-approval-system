@@ -1,0 +1,1552 @@
+2025-09-01 11:49:52 info: Redis client connected
+2025-09-01 11:49:52 info: Connected to Redis successfully
+2025-09-01 11:49:52 info: Server running on port 3000
+2025-09-01 11:49:52 info: Environment: development
+2025-09-01 11:50:26 info: GET /auth/login
+2025-09-01 11:50:41 info: GET /
+2025-09-01 11:50:49 info: GET /
+2025-09-01 11:56:50 info: Redis client connected
+2025-09-01 11:56:50 info: Connected to Redis successfully
+2025-09-01 11:56:50 info: Server running on port 3000
+2025-09-01 11:56:50 info: Environment: development
+2025-09-01 11:59:05 info: Redis client connected
+2025-09-01 11:59:05 info: Connected to Redis successfully
+2025-09-01 11:59:05 info: Server running on port 3000
+2025-09-01 11:59:05 info: Environment: development
+2025-09-01 11:59:12 info: GET /
+2025-09-01 11:59:13 info: GET /
+2025-09-01 11:59:17 info: Redis client connected
+2025-09-01 11:59:17 info: Connected to Redis successfully
+2025-09-01 11:59:17 info: Server running on port 3000
+2025-09-01 11:59:17 info: Environment: development
+2025-09-01 12:00:00 info: Redis client connected
+2025-09-01 12:00:00 info: Connected to Redis successfully
+2025-09-01 12:00:12 info: Redis client connected
+2025-09-01 12:00:12 info: Connected to Redis successfully
+2025-09-01 12:00:12 info: Server running on port 3000
+2025-09-01 12:00:12 info: Environment: development
+2025-09-01 12:00:16 info: Redis client connected
+2025-09-01 12:00:16 info: Connected to Redis successfully
+2025-09-01 12:00:16 info: Server running on port undefined
+2025-09-01 12:00:16 info: Environment: development
+2025-09-01 12:00:27 info: Redis client connected
+2025-09-01 12:00:27 info: Connected to Redis successfully
+2025-09-01 12:00:27 info: Server running on port 3000
+2025-09-01 12:00:27 info: Environment: development
+2025-09-01 12:00:33 info: GET /favicon.ico
+2025-09-01 12:00:47 info: GET /api/leave-requests/me
+2025-09-01 12:00:47 debug: user with ID emp1 not found
+2025-09-01 12:00:47 warn: Authentication failed: User with ID emp1 not found
+2025-09-01 12:01:08 info: POST /api/leave-requests
+2025-09-01 12:01:08 debug: user with ID emp1 not found
+2025-09-01 12:01:08 warn: Authentication failed: User with ID emp1 not found
+2025-09-01 12:01:23 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:01:41 info: POST /api/leave-requests
+2025-09-01 12:01:41 debug: user with ID emp1 not found
+2025-09-01 12:01:41 warn: Authentication failed: User with ID emp1 not found
+2025-09-01 12:02:48 info: Redis client connected
+2025-09-01 12:02:48 info: Connected to Redis successfully
+2025-09-01 12:02:48 info: Server running on port 3000
+2025-09-01 12:02:48 info: Environment: development
+2025-09-01 12:03:53 info: Redis client connected
+2025-09-01 12:03:53 info: Connected to Redis successfully
+2025-09-01 12:03:53 info: Server running on port 3000
+2025-09-01 12:03:53 info: Environment: development
+2025-09-01 12:04:29 info: Redis client connected
+2025-09-01 12:04:29 info: Connected to Redis successfully
+2025-09-01 12:04:29 info: Server running on port 3000
+2025-09-01 12:04:29 info: Environment: development
+2025-09-01 12:04:41 info: Redis client connected
+2025-09-01 12:04:41 info: Connected to Redis
+2025-09-01 12:04:41 debug: Saved user with ID: manager1
+2025-09-01 12:05:12 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:05:25 info: POST /api/leave-requests
+2025-09-01 12:05:25 debug: Found user with ID: emp1
+2025-09-01 12:05:25 debug: User authenticated: emp1 (employee)
+2025-09-01 12:05:25 debug: Found user with ID: emp1
+2025-09-01 12:05:25 debug: Saved leave_request with ID: 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:05:25 info: Leave request created for employee emp1
+2025-09-01 12:05:26 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3cf33fb9431sm14696532f8f.44 - gsmtp
+2025-09-01 12:05:26 info: GET /api/leave-requests/me
+2025-09-01 12:05:26 debug: Found user with ID: emp1
+2025-09-01 12:05:26 debug: User authenticated: emp1 (employee)
+2025-09-01 12:05:26 debug: Found 1 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:05:49 info: GET /api/leave-requests/pending
+2025-09-01 12:05:49 debug: Found user with ID: manager1
+2025-09-01 12:05:49 debug: User authenticated: manager1 (manager)
+2025-09-01 12:05:49 debug: leave_request with ID pending not found
+2025-09-01 12:05:49 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:05:49 error: Error getting leave request: Leave request not found
+2025-09-01 12:05:59 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:06:12 info: GET /api/leave-requests/pending
+2025-09-01 12:06:12 debug: Found user with ID: manager1
+2025-09-01 12:06:12 debug: User authenticated: manager1 (manager)
+2025-09-01 12:06:12 debug: leave_request with ID pending not found
+2025-09-01 12:06:12 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:06:12 error: Error getting leave request: Leave request not found
+2025-09-01 12:09:40 info: Redis client connected
+2025-09-01 12:09:40 info: Connected to Redis successfully
+2025-09-01 12:09:40 info: Server running on port 3000
+2025-09-01 12:09:40 info: Environment: development
+2025-09-01 12:10:02 info: Redis client connected
+2025-09-01 12:10:02 info: Connected to Redis successfully
+2025-09-01 12:10:02 info: Server running on port 3000
+2025-09-01 12:10:02 info: Environment: development
+2025-09-01 12:10:15 info: Redis client connected
+2025-09-01 12:10:15 info: Connected to Redis successfully
+2025-09-01 12:10:15 info: Server running on port 3000
+2025-09-01 12:10:15 info: Environment: development
+2025-09-01 12:11:23 info: Redis client connected
+2025-09-01 12:11:23 info: Connected to Redis
+2025-09-01 12:11:23 debug: Saved user with ID: manager1
+2025-09-01 12:11:32 info: Redis client connected
+2025-09-01 12:11:32 info: Connected to Redis successfully
+2025-09-01 12:11:32 info: Server running on port 3000
+2025-09-01 12:11:32 info: Environment: development
+2025-09-01 12:11:40 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:11:49 info: GET /api/leave-requests/me
+2025-09-01 12:11:49 debug: Found user with ID: emp1
+2025-09-01 12:11:49 debug: User authenticated: emp1 (employee)
+2025-09-01 12:11:49 debug: Found 1 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:12:06 info: POST /api/leave-requests
+2025-09-01 12:12:06 debug: Found user with ID: emp1
+2025-09-01 12:12:06 debug: User authenticated: emp1 (employee)
+2025-09-01 12:12:06 debug: Found user with ID: emp1
+2025-09-01 12:12:06 debug: Saved leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:12:06 info: Leave request created for employee emp1
+2025-09-01 12:12:07 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b6f4aa8a0sm231875725e9.12 - gsmtp
+2025-09-01 12:12:07 info: GET /api/leave-requests/me
+2025-09-01 12:12:07 debug: Found user with ID: emp1
+2025-09-01 12:12:07 debug: User authenticated: emp1 (employee)
+2025-09-01 12:12:07 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:12:26 info: GET /api/leave-requests/status/pending
+2025-09-01 12:12:26 debug: Found user with ID: manager1
+2025-09-01 12:12:26 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:26 debug: Found user with ID: manager1
+2025-09-01 12:12:26 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:12:26 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:12:29 info: GET /api/leave-requests/c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:12:29 debug: Found user with ID: manager1
+2025-09-01 12:12:29 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:29 debug: Found leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:12:29 debug: Found user with ID: manager1
+2025-09-01 12:12:29 debug: Found user with ID: emp1
+2025-09-01 12:12:45 info: PUT /api/leave-requests/c083f607-1b09-46d1-bd31-53a33e161ab3/partially-approve
+2025-09-01 12:12:45 debug: Found user with ID: manager1
+2025-09-01 12:12:45 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:45 debug: Found leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:12:45 debug: Found user with ID: manager1
+2025-09-01 12:12:45 debug: Found user with ID: emp1
+2025-09-01 12:12:45 debug: Saved leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:12:45 info: Leave request c083f607-1b09-46d1-bd31-53a33e161ab3 partially approved by manager manager1
+2025-09-01 12:12:45 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d6cf485eb7sm3609723f8f.3 - gsmtp
+2025-09-01 12:12:45 info: GET /api/leave-requests/status/pending
+2025-09-01 12:12:45 debug: Found user with ID: manager1
+2025-09-01 12:12:45 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:45 debug: Found user with ID: manager1
+2025-09-01 12:12:45 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:12:45 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:12:50 info: GET /api/leave-requests/1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:12:50 debug: Found user with ID: manager1
+2025-09-01 12:12:50 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:50 debug: Found leave_request with ID: 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:12:50 debug: Found user with ID: manager1
+2025-09-01 12:12:50 debug: Found user with ID: emp1
+2025-09-01 12:12:56 info: PUT /api/leave-requests/1f8d3284-7807-4c5c-a49b-4bcd60c7ade3/approve
+2025-09-01 12:12:56 debug: Found user with ID: manager1
+2025-09-01 12:12:56 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:56 debug: Found leave_request with ID: 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:12:56 debug: Found user with ID: manager1
+2025-09-01 12:12:56 debug: Found user with ID: emp1
+2025-09-01 12:12:56 debug: Saved leave_request with ID: 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:12:56 info: Leave request 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3 approved by manager manager1
+2025-09-01 12:12:57 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b66bbcf19sm139642455e9.4 - gsmtp
+2025-09-01 12:12:57 info: GET /api/leave-requests/status/pending
+2025-09-01 12:12:57 debug: Found user with ID: manager1
+2025-09-01 12:12:57 debug: User authenticated: manager1 (manager)
+2025-09-01 12:12:57 debug: Found user with ID: manager1
+2025-09-01 12:12:57 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:12:57 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:13:03 info: GET /api/leave-requests/me
+2025-09-01 12:13:03 debug: Found user with ID: emp1
+2025-09-01 12:13:03 debug: User authenticated: emp1 (employee)
+2025-09-01 12:13:03 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:15:33 info: Redis client connected
+2025-09-01 12:15:33 info: Connected to Redis successfully
+2025-09-01 12:16:18 info: Redis client connected
+2025-09-01 12:16:18 info: Connected to Redis successfully
+2025-09-01 12:16:18 info: Server running on port 3000
+2025-09-01 12:16:18 info: Environment: development
+2025-09-01 12:16:22 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:16:27 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:16:31 info: GET /api/leave-requests/me
+2025-09-01 12:16:31 debug: Found user with ID: emp1
+2025-09-01 12:16:31 debug: User authenticated: emp1 (employee)
+2025-09-01 12:16:31 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:16:33 info: GET /api/leave-requests/c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:16:33 debug: Found user with ID: emp1
+2025-09-01 12:16:33 debug: User authenticated: emp1 (employee)
+2025-09-01 12:16:33 debug: Found leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:16:33 debug: Found user with ID: emp1
+2025-09-01 12:16:41 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:16:43 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:16:46 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:16:58 info: GET /api/leave-requests/status/pending
+2025-09-01 12:16:58 debug: Found user with ID: manager1
+2025-09-01 12:16:58 debug: User authenticated: manager1 (manager)
+2025-09-01 12:16:58 debug: Found user with ID: manager1
+2025-09-01 12:16:58 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:16:58 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:17:06 info: GET /api/leave-requests/me
+2025-09-01 12:17:06 debug: Found user with ID: emp1
+2025-09-01 12:17:06 debug: User authenticated: emp1 (employee)
+2025-09-01 12:17:06 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:18:02 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:18:34 info: Redis client connected
+2025-09-01 12:18:34 info: Connected to Redis successfully
+2025-09-01 12:18:34 info: Server running on port 3000
+2025-09-01 12:18:34 info: Environment: development
+2025-09-01 12:19:08 info: Redis client connected
+2025-09-01 12:19:08 info: Connected to Redis successfully
+2025-09-01 12:19:08 info: Server running on port 3000
+2025-09-01 12:19:08 info: Environment: development
+2025-09-01 12:19:12 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:19:12 info: GET /api/leave-requests/me
+2025-09-01 12:19:12 debug: Found user with ID: emp1
+2025-09-01 12:19:12 debug: User authenticated: emp1 (employee)
+2025-09-01 12:19:12 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:19:15 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:19:15 info: GET /api/leave-requests/me
+2025-09-01 12:19:15 debug: Found user with ID: emp1
+2025-09-01 12:19:15 debug: User authenticated: emp1 (employee)
+2025-09-01 12:19:15 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:19:24 info: GET /api/leave-requests/c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:19:24 debug: Found user with ID: emp1
+2025-09-01 12:19:24 debug: User authenticated: emp1 (employee)
+2025-09-01 12:19:24 debug: Found leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:19:24 debug: Found user with ID: emp1
+2025-09-01 12:20:43 info: Redis client connected
+2025-09-01 12:20:43 info: Connected to Redis successfully
+2025-09-01 12:20:43 info: Server running on port 3000
+2025-09-01 12:20:43 info: Environment: development
+2025-09-01 12:20:59 info: Redis client connected
+2025-09-01 12:20:59 info: Connected to Redis successfully
+2025-09-01 12:20:59 info: Server running on port 3000
+2025-09-01 12:20:59 info: Environment: development
+2025-09-01 12:21:27 info: Redis client connected
+2025-09-01 12:21:27 info: Connected to Redis successfully
+2025-09-01 12:21:27 info: Server running on port 3000
+2025-09-01 12:21:27 info: Environment: development
+2025-09-01 12:22:02 info: Redis client connected
+2025-09-01 12:22:02 info: Connected to Redis successfully
+2025-09-01 12:22:02 info: Server running on port 3000
+2025-09-01 12:22:02 info: Environment: development
+2025-09-01 12:22:07 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:22:07 info: GET /api/leave-requests/me
+2025-09-01 12:22:07 debug: Found user with ID: emp1
+2025-09-01 12:22:07 debug: User authenticated: emp1 (employee)
+2025-09-01 12:22:07 debug: Found 2 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:22:08 info: GET /api/leave-requests/c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:22:08 debug: Found user with ID: emp1
+2025-09-01 12:22:08 debug: User authenticated: emp1 (employee)
+2025-09-01 12:22:08 debug: Found leave_request with ID: c083f607-1b09-46d1-bd31-53a33e161ab3
+2025-09-01 12:22:08 debug: Found user with ID: emp1
+2025-09-01 12:22:26 info: POST /api/leave-requests
+2025-09-01 12:22:26 debug: Found user with ID: emp1
+2025-09-01 12:22:26 debug: User authenticated: emp1 (employee)
+2025-09-01 12:22:26 debug: Found user with ID: emp1
+2025-09-01 12:22:26 debug: Saved leave_request with ID: d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:22:26 info: Leave request created for employee emp1
+2025-09-01 12:22:26 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3cf276d204asm14742753f8f.24 - gsmtp
+2025-09-01 12:22:26 info: GET /api/leave-requests/me
+2025-09-01 12:22:26 debug: Found user with ID: emp1
+2025-09-01 12:22:26 debug: User authenticated: emp1 (employee)
+2025-09-01 12:22:26 debug: Found 3 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:22:36 info: GET /api/leave-requests/status/pending
+2025-09-01 12:22:36 debug: Found user with ID: manager1
+2025-09-01 12:22:36 debug: User authenticated: manager1 (manager)
+2025-09-01 12:22:36 debug: Found user with ID: manager1
+2025-09-01 12:22:36 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:22:36 debug: Found 3 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:22:39 info: GET /api/leave-requests/d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:22:39 debug: Found user with ID: manager1
+2025-09-01 12:22:39 debug: User authenticated: manager1 (manager)
+2025-09-01 12:22:39 debug: Found leave_request with ID: d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:22:39 debug: Found user with ID: manager1
+2025-09-01 12:22:39 debug: Found user with ID: emp1
+2025-09-01 12:22:50 info: PUT /api/leave-requests/d1a87831-89be-44f5-a721-8a946f80ac2c/reject
+2025-09-01 12:22:50 debug: Found user with ID: manager1
+2025-09-01 12:22:50 debug: User authenticated: manager1 (manager)
+2025-09-01 12:22:50 debug: Found leave_request with ID: d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:22:50 debug: Found user with ID: manager1
+2025-09-01 12:22:50 debug: Found user with ID: emp1
+2025-09-01 12:22:50 debug: Saved leave_request with ID: d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:22:50 info: Leave request d1a87831-89be-44f5-a721-8a946f80ac2c rejected by manager manager1
+2025-09-01 12:22:50 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d64ba4ff83sm4307514f8f.4 - gsmtp
+2025-09-01 12:22:50 info: GET /api/leave-requests/status/pending
+2025-09-01 12:22:50 debug: Found user with ID: manager1
+2025-09-01 12:22:50 debug: User authenticated: manager1 (manager)
+2025-09-01 12:22:50 debug: Found user with ID: manager1
+2025-09-01 12:22:50 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:22:50 debug: Found 3 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:23:02 info: GET /api/leave-requests/me
+2025-09-01 12:23:02 debug: Found user with ID: emp1
+2025-09-01 12:23:02 debug: User authenticated: emp1 (employee)
+2025-09-01 12:23:02 debug: Found 3 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:23:06 info: GET /api/leave-requests/d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:23:06 debug: Found user with ID: emp1
+2025-09-01 12:23:06 debug: User authenticated: emp1 (employee)
+2025-09-01 12:23:06 debug: Found leave_request with ID: d1a87831-89be-44f5-a721-8a946f80ac2c
+2025-09-01 12:23:06 debug: Found user with ID: emp1
+2025-09-01 12:23:13 info: GET /api/leave-requests/1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:23:13 debug: Found user with ID: emp1
+2025-09-01 12:23:13 debug: User authenticated: emp1 (employee)
+2025-09-01 12:23:13 debug: Found leave_request with ID: 1f8d3284-7807-4c5c-a49b-4bcd60c7ade3
+2025-09-01 12:23:13 debug: Found user with ID: emp1
+2025-09-01 12:23:56 info: Redis client connected
+2025-09-01 12:23:56 info: Connected to Redis successfully
+2025-09-01 12:23:56 info: Server running on port 3000
+2025-09-01 12:23:56 info: Environment: development
+2025-09-01 12:24:12 info: Redis client connected
+2025-09-01 12:24:12 info: Connected to Redis successfully
+2025-09-01 12:24:12 info: Server running on port 3000
+2025-09-01 12:24:12 info: Environment: development
+2025-09-01 12:24:14 info: Redis client connected
+2025-09-01 12:24:14 info: Connected to Redis successfully
+2025-09-01 12:24:14 info: Server running on port 3000
+2025-09-01 12:24:14 info: Environment: development
+2025-09-01 12:24:18 info: Redis client connected
+2025-09-01 12:24:18 info: Connected to Redis successfully
+2025-09-01 12:24:18 info: Server running on port 3000
+2025-09-01 12:24:18 info: Environment: development
+2025-09-01 12:24:21 info: Redis client connected
+2025-09-01 12:24:21 info: Connected to Redis successfully
+2025-09-01 12:24:21 info: Server running on port 3000
+2025-09-01 12:24:21 info: Environment: development
+2025-09-01 12:24:25 info: Redis client connected
+2025-09-01 12:24:25 info: Connected to Redis successfully
+2025-09-01 12:24:25 info: Server running on port 3000
+2025-09-01 12:24:25 info: Environment: development
+2025-09-01 12:24:38 info: Redis client connected
+2025-09-01 12:24:38 info: Connected to Redis successfully
+2025-09-01 12:24:38 info: Server running on port 3000
+2025-09-01 12:24:38 info: Environment: development
+2025-09-01 12:24:43 info: Redis client connected
+2025-09-01 12:24:43 info: Connected to Redis successfully
+2025-09-01 12:24:43 info: Server running on port 3000
+2025-09-01 12:24:43 info: Environment: development
+2025-09-01 12:24:43 info: Redis client connected
+2025-09-01 12:24:43 info: Connected to Redis successfully
+2025-09-01 12:24:43 info: Server running on port 3000
+2025-09-01 12:24:43 info: Environment: development
+2025-09-01 12:25:57 info: Redis client connected
+2025-09-01 12:25:57 info: Connected to Redis successfully
+2025-09-01 12:25:57 info: Server running on port 3000
+2025-09-01 12:25:57 info: Environment: development
+2025-09-01 12:30:52 info: Redis client connected
+2025-09-01 12:30:52 info: Connected to Redis successfully
+2025-09-01 12:30:52 info: Server running on port 3000
+2025-09-01 12:30:52 info: Environment: development
+2025-09-01 12:31:25 info: Redis client connected
+2025-09-01 12:31:25 info: Connected to Redis successfully
+2025-09-01 12:31:25 info: Server running on port 3000
+2025-09-01 12:31:25 info: Environment: development
+2025-09-01 12:31:33 info: Redis client connected
+2025-09-01 12:31:33 info: Connected to Redis successfully
+2025-09-01 12:31:33 info: Server running on port 3000
+2025-09-01 12:31:33 info: Environment: development
+2025-09-01 12:31:44 info: Redis client connected
+2025-09-01 12:31:44 info: Connected to Redis successfully
+2025-09-01 12:31:44 info: Server running on port 3000
+2025-09-01 12:31:44 info: Environment: development
+2025-09-01 12:32:04 info: Redis client connected
+2025-09-01 12:32:04 info: Connected to Redis successfully
+2025-09-01 12:32:04 info: Server running on port 3000
+2025-09-01 12:32:04 info: Environment: development
+2025-09-01 12:32:30 info: Redis client connected
+2025-09-01 12:32:30 info: Connected to Redis successfully
+2025-09-01 12:32:30 info: Server running on port 3000
+2025-09-01 12:32:30 info: Environment: development
+2025-09-01 12:32:46 info: Redis client connected
+2025-09-01 12:32:46 info: Connected to Redis successfully
+2025-09-01 12:32:46 info: Server running on port 3000
+2025-09-01 12:32:46 info: Environment: development
+2025-09-01 12:33:00 info: Redis client connected
+2025-09-01 12:33:00 info: Connected to Redis successfully
+2025-09-01 12:33:00 info: Server running on port 3000
+2025-09-01 12:33:00 info: Environment: development
+2025-09-01 12:34:19 info: Redis client connected
+2025-09-01 12:34:19 info: Connected to Redis successfully
+2025-09-01 12:34:19 info: Server running on port 3000
+2025-09-01 12:34:19 info: Environment: development
+2025-09-01 12:34:34 info: Redis client connected
+2025-09-01 12:34:34 info: Connected to Redis successfully
+2025-09-01 12:34:34 info: Server running on port 3000
+2025-09-01 12:34:34 info: Environment: development
+2025-09-01 12:49:10 info: Redis client connected
+2025-09-01 12:49:10 info: Connected to Redis successfully
+2025-09-01 12:49:10 info: Server running on port 3000
+2025-09-01 12:49:10 info: Environment: development
+2025-09-01 12:49:15 info: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-09-01 12:49:20 info: GET /api/leave-requests/me
+2025-09-01 12:49:20 debug: Found user with ID: emp1
+2025-09-01 12:49:20 debug: User authenticated: emp1 (employee)
+2025-09-01 12:49:20 debug: Found 3 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:49:32 info: POST /api/leave-requests
+2025-09-01 12:49:32 debug: Found user with ID: emp1
+2025-09-01 12:49:32 debug: User authenticated: emp1 (employee)
+2025-09-01 12:49:32 debug: Found user with ID: emp1
+2025-09-01 12:49:32 debug: Saved leave_request with ID: a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:49:32 info: Leave request created for employee emp1
+2025-09-01 12:49:33 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b7e8879cesm150685365e9.12 - gsmtp
+2025-09-01 12:49:33 info: GET /api/leave-requests/me
+2025-09-01 12:49:33 debug: Found user with ID: emp1
+2025-09-01 12:49:33 debug: User authenticated: emp1 (employee)
+2025-09-01 12:49:33 debug: Found 4 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:49:39 info: GET /api/leave-requests/status/pending
+2025-09-01 12:49:39 debug: Found user with ID: manager1
+2025-09-01 12:49:39 debug: User authenticated: manager1 (manager)
+2025-09-01 12:49:39 debug: Found user with ID: manager1
+2025-09-01 12:49:39 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:49:39 debug: Found 4 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:49:42 info: GET /api/leave-requests/a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:49:42 debug: Found user with ID: manager1
+2025-09-01 12:49:42 debug: User authenticated: manager1 (manager)
+2025-09-01 12:49:42 debug: Found leave_request with ID: a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:49:42 debug: Found user with ID: manager1
+2025-09-01 12:49:42 debug: Found user with ID: emp1
+2025-09-01 12:49:53 info: PUT /api/leave-requests/a2b175bb-95da-490b-aaef-e65b6a3d7f54/partially-approve
+2025-09-01 12:49:53 debug: Found user with ID: manager1
+2025-09-01 12:49:53 debug: User authenticated: manager1 (manager)
+2025-09-01 12:49:53 debug: Found leave_request with ID: a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:49:53 debug: Found user with ID: manager1
+2025-09-01 12:49:53 debug: Found user with ID: emp1
+2025-09-01 12:49:53 debug: Saved leave_request with ID: a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:49:53 info: Leave request a2b175bb-95da-490b-aaef-e65b6a3d7f54 partially approved by manager manager1
+2025-09-01 12:49:54 error: Error sending email: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3d21a32dbc5sm10201639f8f.11 - gsmtp
+2025-09-01 12:49:54 info: GET /api/leave-requests/status/pending
+2025-09-01 12:49:54 debug: Found user with ID: manager1
+2025-09-01 12:49:54 debug: User authenticated: manager1 (manager)
+2025-09-01 12:49:54 debug: Found user with ID: manager1
+2025-09-01 12:49:54 debug: Found 2 user(s) for pattern: user:*
+2025-09-01 12:49:54 debug: Found 4 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:50:00 info: GET /api/leave-requests/me
+2025-09-01 12:50:00 debug: Found user with ID: emp1
+2025-09-01 12:50:00 debug: User authenticated: emp1 (employee)
+2025-09-01 12:50:00 debug: Found 4 leave_request(s) for pattern: leave_request:*
+2025-09-01 12:50:03 info: GET /api/leave-requests/a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:50:03 debug: Found user with ID: emp1
+2025-09-01 12:50:03 debug: User authenticated: emp1 (employee)
+2025-09-01 12:50:03 debug: Found leave_request with ID: a2b175bb-95da-490b-aaef-e65b6a3d7f54
+2025-09-01 12:50:03 debug: Found user with ID: emp1
+2025-09-01 12:50:26 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:50:26 error: Error creating leave request: Database error
+2025-09-01 12:50:26 error: Error getting leave request: Leave request not found
+2025-09-01 12:50:26 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:50:26 error: Error getting employee leave requests: Database error
+2025-09-01 12:50:26 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:50:26 error: Error approving leave request: Leave request not found
+2025-09-01 12:50:26 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:50:26 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:50:26 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:50:26 info: Leave request created for employee emp1
+2025-09-01 12:50:26 error: Error creating leave request: Employee not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: User not found
+2025-09-01 12:50:26 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:50:26 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:50:26 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:50:26 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:50:26 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:50:26 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:55:21 info: Leave request created for employee emp1
+2025-09-01 12:55:21 error: Error creating leave request: Employee not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: User not found
+2025-09-01 12:55:21 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:55:21 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:55:21 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:55:21 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:55:21 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:55:21 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:55:29 info: Leave request created for employee emp1
+2025-09-01 12:55:29 error: Error creating leave request: Employee not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: User not found
+2025-09-01 12:55:29 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:55:29 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:55:29 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:55:29 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:55:29 error: Error partially approving leave request: Only pending requests can be partially approved
+2025-09-01 12:55:29 error: Error rejecting leave request: Only pending requests can be rejected
+2025-09-01 12:57:06 info: Leave request created for employee emp1
+2025-09-01 12:57:06 error: Error creating leave request: Employee not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: User not found
+2025-09-01 12:57:06 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:57:06 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:57:06 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:57:06 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:57:06 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 12:57:06 info: Leave request leave1 rejected by manager manager1
+2025-09-01 12:58:00 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:58:00 error: Error creating leave request: Database error
+2025-09-01 12:58:00 error: Error getting leave request: Leave request not found
+2025-09-01 12:58:00 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:58:00 error: Error getting employee leave requests: Database error
+2025-09-01 12:58:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:58:00 error: Error approving leave request: Leave request not found
+2025-09-01 12:58:00 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:58:00 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:58:00 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:58:00 info: Leave request created for employee emp1
+2025-09-01 12:58:00 error: Error creating leave request: Employee not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: User not found
+2025-09-01 12:58:00 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:58:00 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:58:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:58:00 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:58:00 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 12:58:00 info: Leave request leave1 rejected by manager manager1
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: user.toJSON is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving user: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all users: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding employees by manager ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding user by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all users: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding employees by manager ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave request by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by employee ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by employee ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by status: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave requests by status: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave_request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving leave request: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding leave_request by pattern: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding all leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding pending leave requests: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error saving test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error finding test by ID: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 error: Error deleting test: getRedisClient is not a function
+2025-09-01 12:58:00 debug: User authenticated: emp1 (employee)
+2025-09-01 12:58:00 warn: Authentication failed: No user ID provided
+2025-09-01 12:58:00 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 12:58:00 error: Authentication error: Test error
+2025-09-01 12:58:00 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 12:59:18 debug: Saved user with ID: emp1
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave1
+2025-09-01 12:59:18 error: Error saving user: user.toJSON is not a function
+2025-09-01 12:59:18 debug: user with ID emp1 not found
+2025-09-01 12:59:18 debug: user with ID nonexistent not found
+2025-09-01 12:59:18 debug: Saved user with ID: emp1
+2025-09-01 12:59:18 debug: Saved user with ID: manager1
+2025-09-01 12:59:18 debug: Saved user with ID: manager2
+2025-09-01 12:59:18 debug: Saved user with ID: emp1
+2025-09-01 12:59:18 debug: Saved user with ID: manager1
+2025-09-01 12:59:18 debug: Saved user with ID: emp1
+2025-09-01 12:59:18 debug: Saved user with ID: emp2
+2025-09-01 12:59:18 debug: Saved user with ID: emp3
+2025-09-01 12:59:18 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all users: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 12:59:18 debug: No user found for pattern: user:*
+2025-09-01 12:59:18 debug: No user found for pattern: user:*
+2025-09-01 12:59:18 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 12:59:18 debug: leave_request with ID leave1 not found
+2025-09-01 12:59:18 debug: leave_request with ID nonexistent not found
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave1
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave2
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave3
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave1
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave2
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave3
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave1
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave2
+2025-09-01 12:59:18 debug: Saved leave_request with ID: leave3
+2025-09-01 12:59:18 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 12:59:18 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 12:59:18 debug: Saved test with ID: 123
+2025-09-01 12:59:18 error: Error saving test: Entity must have an ID
+2025-09-01 12:59:18 debug: test with ID nonexistent not found
+2025-09-01 12:59:18 debug: test with ID 123 not found
+2025-09-01 12:59:18 error: Error finding test by ID: ID is required to generate key
+2025-09-01 12:59:18 debug: test with ID 123 not found
+2025-09-01 12:59:18 debug: test with ID nonexistent not found
+2025-09-01 12:59:18 error: Error deleting test: ID is required to generate key
+2025-09-01 12:59:18 error: Error creating leave request: Start date must be before end date
+2025-09-01 12:59:18 error: Error creating leave request: Database error
+2025-09-01 12:59:18 error: Error getting leave request: Leave request not found
+2025-09-01 12:59:18 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 12:59:18 error: Error getting employee leave requests: Database error
+2025-09-01 12:59:18 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:59:18 error: Error approving leave request: Leave request not found
+2025-09-01 12:59:18 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 12:59:18 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 12:59:18 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 12:59:18 info: Leave request created for employee emp1
+2025-09-01 12:59:18 error: Error creating leave request: Employee not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: Leave request not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: User not found
+2025-09-01 12:59:18 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 12:59:18 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 12:59:18 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 12:59:18 info: Leave request leave1 approved by manager manager1
+2025-09-01 12:59:18 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 12:59:18 info: Leave request leave1 rejected by manager manager1
+2025-09-01 12:59:18 debug: User authenticated: emp1 (employee)
+2025-09-01 12:59:18 warn: Authentication failed: No user ID provided
+2025-09-01 12:59:18 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 12:59:18 error: Authentication error: Test error
+2025-09-01 12:59:18 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:00:20 debug: Saved user with ID: emp1
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:00:20 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:00:20 debug: user with ID emp1 not found
+2025-09-01 13:00:20 debug: user with ID nonexistent not found
+2025-09-01 13:00:20 debug: Saved user with ID: emp1
+2025-09-01 13:00:20 debug: Saved user with ID: manager1
+2025-09-01 13:00:20 debug: Saved user with ID: manager2
+2025-09-01 13:00:20 debug: Saved user with ID: emp1
+2025-09-01 13:00:20 debug: Saved user with ID: manager1
+2025-09-01 13:00:20 debug: Saved user with ID: emp1
+2025-09-01 13:00:20 debug: Saved user with ID: emp2
+2025-09-01 13:00:20 debug: Saved user with ID: emp3
+2025-09-01 13:00:20 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all users: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 13:00:20 debug: No user found for pattern: user:*
+2025-09-01 13:00:20 debug: No user found for pattern: user:*
+2025-09-01 13:00:20 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:00:20 debug: leave_request with ID leave1 not found
+2025-09-01 13:00:20 debug: leave_request with ID nonexistent not found
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:00:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:00:20 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:00:20 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:00:20 debug: Saved test with ID: 123
+2025-09-01 13:00:20 error: Error saving test: Entity must have an ID
+2025-09-01 13:00:20 debug: test with ID nonexistent not found
+2025-09-01 13:00:20 debug: test with ID 123 not found
+2025-09-01 13:00:20 error: Error finding test by ID: ID is required
+2025-09-01 13:00:20 debug: test with ID 123 not found
+2025-09-01 13:00:20 debug: test with ID nonexistent not found
+2025-09-01 13:00:20 error: Error deleting test: ID is required
+2025-09-01 13:00:20 debug: test with ID 123 does not exist
+2025-09-01 13:00:20 debug: test with ID nonexistent does not exist
+2025-09-01 13:00:20 error: Error checking if test exists: ID is required
+2025-09-01 13:00:20 debug: No test found for pattern: test:*
+2025-09-01 13:00:20 debug: No test found for pattern: test:*
+2025-09-01 13:00:20 info: Leave request created for employee emp1
+2025-09-01 13:00:20 error: Error creating leave request: Employee not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: User not found
+2025-09-01 13:00:20 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:00:20 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:00:20 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:00:20 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:00:20 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:00:20 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:00:20 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:00:20 error: Error creating leave request: Database error
+2025-09-01 13:00:20 error: Error getting leave request: Leave request not found
+2025-09-01 13:00:20 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:00:20 error: Error getting employee leave requests: Database error
+2025-09-01 13:00:20 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:00:20 error: Error approving leave request: Leave request not found
+2025-09-01 13:00:20 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:00:20 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:00:20 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:00:20 debug: User authenticated: emp1 (employee)
+2025-09-01 13:00:20 warn: Authentication failed: No user ID provided
+2025-09-01 13:00:20 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:00:20 error: Authentication error: Test error
+2025-09-01 13:00:20 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:00:52 debug: Saved test with ID: 123
+2025-09-01 13:00:52 error: Error saving test: Entity must have an ID
+2025-09-01 13:00:52 debug: test with ID nonexistent not found
+2025-09-01 13:00:52 debug: test with ID 123 not found
+2025-09-01 13:00:52 error: Error finding test by ID: ID is required
+2025-09-01 13:00:52 debug: test with ID 123 not found
+2025-09-01 13:00:52 debug: test with ID nonexistent not found
+2025-09-01 13:00:52 error: Error deleting test: ID is required
+2025-09-01 13:00:52 debug: test with ID 123 does not exist
+2025-09-01 13:00:52 debug: test with ID nonexistent does not exist
+2025-09-01 13:00:52 error: Error checking if test exists: ID is required
+2025-09-01 13:00:52 debug: No test found for pattern: test:*
+2025-09-01 13:00:52 debug: No test found for pattern: test:*
+2025-09-01 13:01:00 debug: Saved user with ID: emp1
+2025-09-01 13:01:00 debug: Saved test with ID: 123
+2025-09-01 13:01:00 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:01:00 debug: user with ID emp1 not found
+2025-09-01 13:01:00 debug: user with ID nonexistent not found
+2025-09-01 13:01:00 debug: Saved user with ID: emp1
+2025-09-01 13:01:00 debug: Saved user with ID: manager1
+2025-09-01 13:01:00 debug: Saved user with ID: manager2
+2025-09-01 13:01:00 debug: Saved user with ID: emp1
+2025-09-01 13:01:00 debug: Saved user with ID: manager1
+2025-09-01 13:01:00 debug: Saved user with ID: emp1
+2025-09-01 13:01:00 debug: Saved user with ID: emp2
+2025-09-01 13:01:00 debug: Saved user with ID: emp3
+2025-09-01 13:01:00 error: Error finding user by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all users: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding employees by manager ID: client.mGet is not a function
+2025-09-01 13:01:00 debug: No user found for pattern: user:*
+2025-09-01 13:01:00 debug: No user found for pattern: user:*
+2025-09-01 13:01:00 error: Error saving test: Entity must have an ID
+2025-09-01 13:01:00 debug: test with ID nonexistent not found
+2025-09-01 13:01:00 debug: test with ID 123 not found
+2025-09-01 13:01:00 error: Error finding test by ID: ID is required
+2025-09-01 13:01:00 debug: test with ID 123 not found
+2025-09-01 13:01:00 debug: test with ID nonexistent not found
+2025-09-01 13:01:00 error: Error deleting test: ID is required
+2025-09-01 13:01:00 debug: test with ID 123 does not exist
+2025-09-01 13:01:00 debug: test with ID nonexistent does not exist
+2025-09-01 13:01:00 error: Error checking if test exists: ID is required
+2025-09-01 13:01:00 debug: No test found for pattern: test:*
+2025-09-01 13:01:00 debug: No test found for pattern: test:*
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave1
+2025-09-01 13:01:00 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:01:00 debug: leave_request with ID leave1 not found
+2025-09-01 13:01:00 debug: leave_request with ID nonexistent not found
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave1
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave2
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave3
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave requests by employee ID: client.mGet is not a function
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave1
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave2
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave3
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding leave requests by status: client.mGet is not a function
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave1
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave2
+2025-09-01 13:01:00 debug: Saved leave_request with ID: leave3
+2025-09-01 13:01:00 error: Error finding leave_request by pattern: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding all leave requests: client.mGet is not a function
+2025-09-01 13:01:00 error: Error finding pending leave requests: client.mGet is not a function
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:00 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:01:01 info: Leave request created for employee emp1
+2025-09-01 13:01:01 error: Error creating leave request: Employee not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: User not found
+2025-09-01 13:01:01 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:01:01 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:01:01 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:01:01 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:01:01 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:01:01 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:01:01 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:01:01 error: Error creating leave request: Database error
+2025-09-01 13:01:01 error: Error getting leave request: Leave request not found
+2025-09-01 13:01:01 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:01:01 error: Error getting employee leave requests: Database error
+2025-09-01 13:01:01 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:01:01 error: Error approving leave request: Leave request not found
+2025-09-01 13:01:01 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:01:01 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:01:01 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:01:01 debug: User authenticated: emp1 (employee)
+2025-09-01 13:01:01 warn: Authentication failed: No user ID provided
+2025-09-01 13:01:01 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:01:01 error: Authentication error: Test error
+2025-09-01 13:01:01 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:01:59 debug: Saved test with ID: 123
+2025-09-01 13:01:59 error: Error saving test: Entity must have an ID
+2025-09-01 13:01:59 debug: test with ID nonexistent not found
+2025-09-01 13:01:59 debug: Found test with ID: 123
+2025-09-01 13:01:59 error: Error finding test by ID: ID is required
+2025-09-01 13:01:59 debug: test with ID 123 deleted
+2025-09-01 13:01:59 debug: test with ID nonexistent not found
+2025-09-01 13:01:59 error: Error deleting test: ID is required
+2025-09-01 13:01:59 debug: test with ID 123 exists
+2025-09-01 13:01:59 debug: test with ID nonexistent does not exist
+2025-09-01 13:01:59 error: Error checking if test exists: ID is required
+2025-09-01 13:01:59 debug: No test found for pattern: test:*
+2025-09-01 13:01:59 debug: No test found for pattern: test:*
+2025-09-01 13:02:50 debug: Saved test with ID: 123
+2025-09-01 13:02:50 error: Error saving test: Entity must have an ID
+2025-09-01 13:02:50 debug: test with ID nonexistent not found
+2025-09-01 13:02:50 debug: Found test with ID: 123
+2025-09-01 13:02:50 error: Error finding test by ID: ID is required
+2025-09-01 13:02:50 debug: test with ID 123 deleted
+2025-09-01 13:02:50 debug: test with ID nonexistent not found
+2025-09-01 13:02:50 error: Error deleting test: ID is required
+2025-09-01 13:02:50 debug: test with ID 123 exists
+2025-09-01 13:02:50 debug: test with ID nonexistent does not exist
+2025-09-01 13:02:50 error: Error checking if test exists: ID is required
+2025-09-01 13:02:50 error: Error finding test by pattern: client.mGet is not a function
+2025-09-01 13:02:50 error: Error finding all tests: client.mGet is not a function
+2025-09-01 13:02:50 debug: No test found for pattern: *
+2025-09-01 13:04:10 debug: Saved test with ID: 123
+2025-09-01 13:04:10 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:10 debug: test with ID nonexistent not found
+2025-09-01 13:04:10 debug: Found test with ID: 123
+2025-09-01 13:04:10 error: Error finding test by ID: ID is required
+2025-09-01 13:04:10 debug: test with ID 123 deleted
+2025-09-01 13:04:10 debug: test with ID nonexistent not found
+2025-09-01 13:04:10 error: Error deleting test: ID is required
+2025-09-01 13:04:10 debug: test with ID 123 exists
+2025-09-01 13:04:10 debug: test with ID nonexistent does not exist
+2025-09-01 13:04:10 error: Error checking if test exists: ID is required
+2025-09-01 13:04:10 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:04:10 debug: No test found for pattern: *
+2025-09-01 13:04:17 debug: Saved user with ID: emp1
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:17 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:04:17 debug: user with ID emp1 not found
+2025-09-01 13:04:17 debug: user with ID nonexistent not found
+2025-09-01 13:04:17 debug: Saved user with ID: emp1
+2025-09-01 13:04:17 debug: Saved user with ID: manager1
+2025-09-01 13:04:17 debug: Saved user with ID: manager2
+2025-09-01 13:04:17 debug: Saved user with ID: emp1
+2025-09-01 13:04:17 debug: Saved user with ID: manager1
+2025-09-01 13:04:17 debug: Saved user with ID: emp1
+2025-09-01 13:04:17 debug: Saved user with ID: emp2
+2025-09-01 13:04:17 debug: Saved user with ID: emp3
+2025-09-01 13:04:17 debug: No user found for pattern: user:*
+2025-09-01 13:04:17 debug: No user found for pattern: user:*
+2025-09-01 13:04:17 debug: No user found for pattern: user:*
+2025-09-01 13:04:17 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:04:17 debug: leave_request with ID leave1 not found
+2025-09-01 13:04:17 debug: leave_request with ID nonexistent not found
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:17 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:17 debug: Saved test with ID: 123
+2025-09-01 13:04:17 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:17 debug: test with ID nonexistent not found
+2025-09-01 13:04:17 debug: Found test with ID: 123
+2025-09-01 13:04:17 error: Error finding test by ID: ID is required
+2025-09-01 13:04:17 debug: test with ID 123 deleted
+2025-09-01 13:04:17 debug: test with ID nonexistent not found
+2025-09-01 13:04:17 error: Error deleting test: ID is required
+2025-09-01 13:04:17 debug: test with ID 123 exists
+2025-09-01 13:04:17 debug: test with ID nonexistent does not exist
+2025-09-01 13:04:17 error: Error checking if test exists: ID is required
+2025-09-01 13:04:17 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:04:17 debug: No test found for pattern: *
+2025-09-01 13:04:17 info: Leave request created for employee emp1
+2025-09-01 13:04:17 error: Error creating leave request: Employee not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: User not found
+2025-09-01 13:04:17 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:04:17 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:04:17 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:17 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:04:17 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:04:17 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:04:17 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:04:17 error: Error creating leave request: Database error
+2025-09-01 13:04:17 error: Error getting leave request: Leave request not found
+2025-09-01 13:04:17 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:04:17 error: Error getting employee leave requests: Database error
+2025-09-01 13:04:17 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:17 error: Error approving leave request: Leave request not found
+2025-09-01 13:04:17 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:04:17 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:04:17 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:04:17 debug: User authenticated: emp1 (employee)
+2025-09-01 13:04:17 warn: Authentication failed: No user ID provided
+2025-09-01 13:04:17 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:04:17 error: Authentication error: Test error
+2025-09-01 13:04:17 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:04:33 debug: Saved user with ID: emp1
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:33 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:04:33 debug: user with ID emp1 not found
+2025-09-01 13:04:33 debug: user with ID nonexistent not found
+2025-09-01 13:04:33 debug: Saved user with ID: emp1
+2025-09-01 13:04:33 debug: Saved user with ID: manager1
+2025-09-01 13:04:33 debug: Saved user with ID: manager2
+2025-09-01 13:04:33 debug: Saved user with ID: emp1
+2025-09-01 13:04:33 debug: Saved user with ID: manager1
+2025-09-01 13:04:33 debug: Saved user with ID: emp1
+2025-09-01 13:04:33 debug: Saved user with ID: emp2
+2025-09-01 13:04:33 debug: Saved user with ID: emp3
+2025-09-01 13:04:33 debug: No user found for pattern: user:*
+2025-09-01 13:04:33 debug: No user found for pattern: user:*
+2025-09-01 13:04:33 debug: No user found for pattern: user:*
+2025-09-01 13:04:33 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:04:33 debug: leave_request with ID leave1 not found
+2025-09-01 13:04:33 debug: leave_request with ID nonexistent not found
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:33 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:33 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:04:33 error: Error creating leave request: Database error
+2025-09-01 13:04:33 error: Error getting leave request: Leave request not found
+2025-09-01 13:04:33 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:04:33 error: Error getting employee leave requests: Database error
+2025-09-01 13:04:33 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:33 error: Error approving leave request: Leave request not found
+2025-09-01 13:04:33 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:04:33 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:04:33 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:04:33 info: Leave request created for employee emp1
+2025-09-01 13:04:33 error: Error creating leave request: Employee not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: User not found
+2025-09-01 13:04:33 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:04:33 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:04:33 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:04:33 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:04:33 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:04:33 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:04:33 debug: User authenticated: emp1 (employee)
+2025-09-01 13:04:33 warn: Authentication failed: No user ID provided
+2025-09-01 13:04:33 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:04:33 error: Authentication error: Test error
+2025-09-01 13:04:33 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:04:33 debug: Saved test with ID: 123
+2025-09-01 13:04:33 error: Error saving test: Entity must have an ID
+2025-09-01 13:04:33 debug: test with ID nonexistent not found
+2025-09-01 13:04:33 debug: Found test with ID: 123
+2025-09-01 13:04:33 error: Error finding test by ID: ID is required
+2025-09-01 13:04:33 debug: test with ID 123 deleted
+2025-09-01 13:04:33 debug: test with ID nonexistent not found
+2025-09-01 13:04:33 error: Error deleting test: ID is required
+2025-09-01 13:04:33 debug: test with ID 123 exists
+2025-09-01 13:04:33 debug: test with ID nonexistent does not exist
+2025-09-01 13:04:33 error: Error checking if test exists: ID is required
+2025-09-01 13:04:33 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:04:33 debug: No test found for pattern: *
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:58 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:04:58 debug: leave_request with ID leave1 not found
+2025-09-01 13:04:58 debug: leave_request with ID nonexistent not found
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave1
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave2
+2025-09-01 13:04:58 debug: Saved leave_request with ID: leave3
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:04:58 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:47 debug: Saved user with ID: emp1
+2025-09-01 13:05:47 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:05:47 debug: leave_request with ID leave1 not found
+2025-09-01 13:05:47 debug: leave_request with ID nonexistent not found
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:47 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:47 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:05:47 debug: user with ID emp1 not found
+2025-09-01 13:05:47 debug: user with ID nonexistent not found
+2025-09-01 13:05:47 debug: Saved user with ID: emp1
+2025-09-01 13:05:47 debug: Saved user with ID: manager1
+2025-09-01 13:05:47 debug: Saved user with ID: manager2
+2025-09-01 13:05:47 debug: Saved user with ID: emp1
+2025-09-01 13:05:47 debug: Saved user with ID: manager1
+2025-09-01 13:05:47 debug: Saved user with ID: emp1
+2025-09-01 13:05:47 debug: Saved user with ID: emp2
+2025-09-01 13:05:47 debug: Saved user with ID: emp3
+2025-09-01 13:05:47 debug: No user found for pattern: user:*
+2025-09-01 13:05:47 debug: No user found for pattern: user:*
+2025-09-01 13:05:47 debug: No user found for pattern: user:*
+2025-09-01 13:05:47 info: Leave request created for employee emp1
+2025-09-01 13:05:47 error: Error creating leave request: Employee not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: User not found
+2025-09-01 13:05:47 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:05:47 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:05:47 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:47 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:05:47 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:05:47 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:05:47 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:05:47 error: Error creating leave request: Database error
+2025-09-01 13:05:47 error: Error getting leave request: Leave request not found
+2025-09-01 13:05:47 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:05:47 error: Error getting employee leave requests: Database error
+2025-09-01 13:05:47 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:47 error: Error approving leave request: Leave request not found
+2025-09-01 13:05:47 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:05:47 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:05:47 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:05:47 debug: Saved test with ID: 123
+2025-09-01 13:05:47 error: Error saving test: Entity must have an ID
+2025-09-01 13:05:47 debug: test with ID nonexistent not found
+2025-09-01 13:05:47 debug: Found test with ID: 123
+2025-09-01 13:05:47 error: Error finding test by ID: ID is required
+2025-09-01 13:05:47 debug: test with ID 123 deleted
+2025-09-01 13:05:47 debug: test with ID nonexistent not found
+2025-09-01 13:05:47 error: Error deleting test: ID is required
+2025-09-01 13:05:47 debug: test with ID 123 exists
+2025-09-01 13:05:47 debug: test with ID nonexistent does not exist
+2025-09-01 13:05:47 error: Error checking if test exists: ID is required
+2025-09-01 13:05:47 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:05:47 debug: No test found for pattern: *
+2025-09-01 13:05:47 debug: User authenticated: emp1 (employee)
+2025-09-01 13:05:47 warn: Authentication failed: No user ID provided
+2025-09-01 13:05:47 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:05:47 error: Authentication error: Test error
+2025-09-01 13:05:47 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:54 debug: Saved user with ID: emp1
+2025-09-01 13:05:54 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:05:54 debug: leave_request with ID leave1 not found
+2025-09-01 13:05:54 debug: leave_request with ID nonexistent not found
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave1
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave2
+2025-09-01 13:05:54 debug: Saved leave_request with ID: leave3
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:05:54 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:05:54 debug: user with ID emp1 not found
+2025-09-01 13:05:54 debug: user with ID nonexistent not found
+2025-09-01 13:05:54 debug: Saved user with ID: emp1
+2025-09-01 13:05:54 debug: Saved user with ID: manager1
+2025-09-01 13:05:54 debug: Saved user with ID: manager2
+2025-09-01 13:05:54 debug: Saved user with ID: emp1
+2025-09-01 13:05:54 debug: Saved user with ID: manager1
+2025-09-01 13:05:54 debug: Saved user with ID: emp1
+2025-09-01 13:05:54 debug: Saved user with ID: emp2
+2025-09-01 13:05:54 debug: Saved user with ID: emp3
+2025-09-01 13:05:54 debug: No user found for pattern: user:*
+2025-09-01 13:05:54 debug: No user found for pattern: user:*
+2025-09-01 13:05:54 debug: No user found for pattern: user:*
+2025-09-01 13:05:54 info: Leave request created for employee emp1
+2025-09-01 13:05:54 error: Error creating leave request: Employee not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: User not found
+2025-09-01 13:05:54 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:05:54 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:05:54 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:54 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:05:54 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:05:54 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:05:55 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:05:55 error: Error creating leave request: Database error
+2025-09-01 13:05:55 error: Error getting leave request: Leave request not found
+2025-09-01 13:05:55 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:05:55 error: Error getting employee leave requests: Database error
+2025-09-01 13:05:55 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:05:55 error: Error approving leave request: Leave request not found
+2025-09-01 13:05:55 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:05:55 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:05:55 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:05:55 debug: Saved test with ID: 123
+2025-09-01 13:05:55 error: Error saving test: Entity must have an ID
+2025-09-01 13:05:55 debug: test with ID nonexistent not found
+2025-09-01 13:05:55 debug: Found test with ID: 123
+2025-09-01 13:05:55 error: Error finding test by ID: ID is required
+2025-09-01 13:05:55 debug: test with ID 123 deleted
+2025-09-01 13:05:55 debug: test with ID nonexistent not found
+2025-09-01 13:05:55 error: Error deleting test: ID is required
+2025-09-01 13:05:55 debug: test with ID 123 exists
+2025-09-01 13:05:55 debug: test with ID nonexistent does not exist
+2025-09-01 13:05:55 error: Error checking if test exists: ID is required
+2025-09-01 13:05:55 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:05:55 debug: No test found for pattern: *
+2025-09-01 13:05:55 debug: User authenticated: emp1 (employee)
+2025-09-01 13:05:55 warn: Authentication failed: No user ID provided
+2025-09-01 13:05:55 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:05:55 error: Authentication error: Test error
+2025-09-01 13:05:55 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:08 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:06:08 debug: leave_request with ID leave1 not found
+2025-09-01 13:06:08 debug: leave_request with ID nonexistent not found
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:08 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:08 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:20 error: Error saving leave request: leaveRequest.toJSON is not a function
+2025-09-01 13:06:20 debug: leave_request with ID leave1 not found
+2025-09-01 13:06:20 debug: leave_request with ID nonexistent not found
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave1
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave2
+2025-09-01 13:06:20 debug: Saved leave_request with ID: leave3
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:06:20 debug: No leave_request found for pattern: leave_request:*
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave1
+2025-09-01 13:07:55 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:07:55 debug: leave-request with ID leave1 not found
+2025-09-01 13:07:55 debug: leave-request with ID nonexistent not found
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave1
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave2
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave3
+2025-09-01 13:07:55 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:07:55 debug: No leave-request found for pattern: *
+2025-09-01 13:07:55 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave1
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave2
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave3
+2025-09-01 13:07:55 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:07:55 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:07:55 debug: No leave-request found for pattern: *
+2025-09-01 13:07:55 error: Error finding leave requests by status: Status is required
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave1
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave2
+2025-09-01 13:07:55 debug: Saved leave-request with ID: leave3
+2025-09-01 13:07:55 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:07:55 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:07:55 debug: No leave-request found for pattern: *
+2025-09-01 13:07:55 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:07:55 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:07:55 debug: No leave-request found for pattern: *
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave1
+2025-09-01 13:08:47 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:08:47 debug: Found leave-request with ID: leave1
+2025-09-01 13:08:47 debug: leave-request with ID nonexistent not found
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave1
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave2
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave3
+2025-09-01 13:08:47 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:08:47 debug: No leave-request found for pattern: *
+2025-09-01 13:08:47 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave1
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave2
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave3
+2025-09-01 13:08:47 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:08:47 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:08:47 debug: No leave-request found for pattern: *
+2025-09-01 13:08:47 error: Error finding leave requests by status: Status is required
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave1
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave2
+2025-09-01 13:08:47 debug: Saved leave-request with ID: leave3
+2025-09-01 13:08:47 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:08:47 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:08:47 debug: No leave-request found for pattern: *
+2025-09-01 13:08:47 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:08:47 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:08:47 debug: No leave-request found for pattern: *
+2025-09-01 13:08:57 debug: Saved user with ID: emp1
+2025-09-01 13:08:57 error: Error saving user: user.toJSON is not a function
+2025-09-01 13:08:57 debug: user with ID emp1 not found
+2025-09-01 13:08:57 debug: user with ID nonexistent not found
+2025-09-01 13:08:57 debug: Saved user with ID: emp1
+2025-09-01 13:08:57 debug: Saved user with ID: manager1
+2025-09-01 13:08:57 debug: Saved user with ID: manager2
+2025-09-01 13:08:57 debug: Saved user with ID: emp1
+2025-09-01 13:08:57 debug: Saved user with ID: manager1
+2025-09-01 13:08:57 debug: Saved user with ID: emp1
+2025-09-01 13:08:57 debug: Saved user with ID: emp2
+2025-09-01 13:08:57 debug: Saved user with ID: emp3
+2025-09-01 13:08:57 debug: No user found for pattern: user:*
+2025-09-01 13:08:57 debug: No user found for pattern: user:*
+2025-09-01 13:08:57 debug: No user found for pattern: user:*
+2025-09-01 13:10:52 debug: Saved user with ID: emp1
+2025-09-01 13:10:52 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:10:52 debug: Found user with ID: emp1
+2025-09-01 13:10:52 debug: user with ID nonexistent not found
+2025-09-01 13:10:52 debug: Saved user with ID: emp1
+2025-09-01 13:10:52 debug: Found 1 user(s) for pattern: *
+2025-09-01 13:10:52 debug: No user found for pattern: *
+2025-09-01 13:10:52 error: Error finding user by email: Email is required
+2025-09-01 13:10:52 debug: Saved user with ID: manager1
+2025-09-01 13:10:52 debug: Saved user with ID: manager2
+2025-09-01 13:10:52 debug: Saved user with ID: emp1
+2025-09-01 13:10:52 debug: Found 3 user(s) for pattern: *
+2025-09-01 13:10:52 debug: No user found for pattern: *
+2025-09-01 13:10:52 debug: Saved user with ID: manager1
+2025-09-01 13:10:52 debug: Saved user with ID: emp1
+2025-09-01 13:10:52 debug: Saved user with ID: emp2
+2025-09-01 13:10:52 debug: Saved user with ID: emp3
+2025-09-01 13:10:52 debug: Found 4 user(s) for pattern: *
+2025-09-01 13:10:52 debug: No user found for pattern: *
+2025-09-01 13:10:52 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:00 debug: Saved user with ID: emp1
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:00 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:11:00 debug: Found user with ID: emp1
+2025-09-01 13:11:00 debug: user with ID nonexistent not found
+2025-09-01 13:11:00 debug: Saved user with ID: emp1
+2025-09-01 13:11:00 debug: Found 1 user(s) for pattern: *
+2025-09-01 13:11:00 debug: No user found for pattern: *
+2025-09-01 13:11:00 error: Error finding user by email: Email is required
+2025-09-01 13:11:00 debug: Saved user with ID: manager1
+2025-09-01 13:11:00 debug: Saved user with ID: manager2
+2025-09-01 13:11:00 debug: Saved user with ID: emp1
+2025-09-01 13:11:00 debug: Found 3 user(s) for pattern: *
+2025-09-01 13:11:00 debug: No user found for pattern: *
+2025-09-01 13:11:00 debug: Saved user with ID: manager1
+2025-09-01 13:11:00 debug: Saved user with ID: emp1
+2025-09-01 13:11:00 debug: Saved user with ID: emp2
+2025-09-01 13:11:00 debug: Saved user with ID: emp3
+2025-09-01 13:11:00 debug: Found 4 user(s) for pattern: *
+2025-09-01 13:11:00 debug: No user found for pattern: *
+2025-09-01 13:11:00 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:00 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:11:00 debug: Found leave-request with ID: leave1
+2025-09-01 13:11:00 debug: leave-request with ID nonexistent not found
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:00 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:00 debug: No leave-request found for pattern: *
+2025-09-01 13:11:00 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:00 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:00 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:00 debug: No leave-request found for pattern: *
+2025-09-01 13:11:00 error: Error finding leave requests by status: Status is required
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:00 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:00 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:00 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:00 debug: No leave-request found for pattern: *
+2025-09-01 13:11:00 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:11:00 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:11:00 debug: No leave-request found for pattern: *
+2025-09-01 13:11:00 info: Leave request created for employee emp1
+2025-09-01 13:11:00 error: Error creating leave request: Employee not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: User not found
+2025-09-01 13:11:00 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:11:00 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:11:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:00 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:11:00 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:11:00 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:11:00 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:11:00 error: Error creating leave request: Database error
+2025-09-01 13:11:00 error: Error getting leave request: Leave request not found
+2025-09-01 13:11:00 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:11:00 error: Error getting employee leave requests: Database error
+2025-09-01 13:11:00 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:00 error: Error approving leave request: Leave request not found
+2025-09-01 13:11:00 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:11:00 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:11:00 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:11:01 debug: Saved test with ID: 123
+2025-09-01 13:11:01 error: Error saving test: Entity must have an ID
+2025-09-01 13:11:01 debug: test with ID nonexistent not found
+2025-09-01 13:11:01 debug: Found test with ID: 123
+2025-09-01 13:11:01 error: Error finding test by ID: ID is required
+2025-09-01 13:11:01 debug: test with ID 123 deleted
+2025-09-01 13:11:01 debug: test with ID nonexistent not found
+2025-09-01 13:11:01 error: Error deleting test: ID is required
+2025-09-01 13:11:01 debug: test with ID 123 exists
+2025-09-01 13:11:01 debug: test with ID nonexistent does not exist
+2025-09-01 13:11:01 error: Error checking if test exists: ID is required
+2025-09-01 13:11:01 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:11:01 debug: No test found for pattern: *
+2025-09-01 13:11:01 debug: User authenticated: emp1 (employee)
+2025-09-01 13:11:01 warn: Authentication failed: No user ID provided
+2025-09-01 13:11:01 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:11:01 error: Authentication error: Test error
+2025-09-01 13:11:01 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:11:12 debug: Saved user with ID: emp1
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:12 error: Error saving user: Entity must be an instance of User
+2025-09-01 13:11:12 debug: Found user with ID: emp1
+2025-09-01 13:11:12 debug: user with ID nonexistent not found
+2025-09-01 13:11:12 debug: Saved user with ID: emp1
+2025-09-01 13:11:12 debug: Found 1 user(s) for pattern: *
+2025-09-01 13:11:12 debug: No user found for pattern: *
+2025-09-01 13:11:12 error: Error finding user by email: Email is required
+2025-09-01 13:11:12 debug: Saved user with ID: manager1
+2025-09-01 13:11:12 debug: Saved user with ID: manager2
+2025-09-01 13:11:12 debug: Saved user with ID: emp1
+2025-09-01 13:11:12 debug: Found 3 user(s) for pattern: *
+2025-09-01 13:11:12 debug: No user found for pattern: *
+2025-09-01 13:11:12 debug: Saved user with ID: manager1
+2025-09-01 13:11:12 debug: Saved user with ID: emp1
+2025-09-01 13:11:12 debug: Saved user with ID: emp2
+2025-09-01 13:11:12 debug: Saved user with ID: emp3
+2025-09-01 13:11:12 debug: Found 4 user(s) for pattern: *
+2025-09-01 13:11:12 debug: No user found for pattern: *
+2025-09-01 13:11:12 error: Error finding employees by manager ID: Manager ID is required
+2025-09-01 13:11:12 error: Error saving leave request: Entity must be an instance of LeaveRequest
+2025-09-01 13:11:12 debug: Found leave-request with ID: leave1
+2025-09-01 13:11:12 debug: leave-request with ID nonexistent not found
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:12 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:12 debug: No leave-request found for pattern: *
+2025-09-01 13:11:12 error: Error finding leave requests by employee ID: Employee ID is required
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:12 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:12 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:12 debug: No leave-request found for pattern: *
+2025-09-01 13:11:12 error: Error finding leave requests by status: Status is required
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave1
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave2
+2025-09-01 13:11:12 debug: Saved leave-request with ID: leave3
+2025-09-01 13:11:12 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:12 debug: Found 3 leave-request(s) for pattern: *
+2025-09-01 13:11:12 debug: No leave-request found for pattern: *
+2025-09-01 13:11:12 error: Error finding pending leave requests: Employee IDs array is required
+2025-09-01 13:11:12 error: Error finding pending leave requests: Employee IDs must be an array
+2025-09-01 13:11:12 debug: No leave-request found for pattern: *
+2025-09-01 13:11:12 info: Leave request created for employee emp1
+2025-09-01 13:11:12 error: Error creating leave request: Employee not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: Leave request not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: User not found
+2025-09-01 13:11:12 error: Error getting leave request by ID: Not authorized to view this leave request
+2025-09-01 13:11:12 error: Error getting employee leave requests: Not authorized to view these leave requests
+2025-09-01 13:11:12 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:12 info: Leave request leave1 approved by manager manager1
+2025-09-01 13:11:12 info: Leave request leave1 partially approved by manager manager1
+2025-09-01 13:11:12 info: Leave request leave1 rejected by manager manager1
+2025-09-01 13:11:12 debug: Saved test with ID: 123
+2025-09-01 13:11:12 error: Error saving test: Entity must have an ID
+2025-09-01 13:11:12 debug: test with ID nonexistent not found
+2025-09-01 13:11:12 debug: Found test with ID: 123
+2025-09-01 13:11:12 error: Error finding test by ID: ID is required
+2025-09-01 13:11:12 debug: test with ID 123 deleted
+2025-09-01 13:11:12 debug: test with ID nonexistent not found
+2025-09-01 13:11:12 error: Error deleting test: ID is required
+2025-09-01 13:11:12 debug: test with ID 123 exists
+2025-09-01 13:11:12 debug: test with ID nonexistent does not exist
+2025-09-01 13:11:12 error: Error checking if test exists: ID is required
+2025-09-01 13:11:12 debug: Found 3 test(s) for pattern: *
+2025-09-01 13:11:12 debug: No test found for pattern: *
+2025-09-01 13:11:12 error: Error creating leave request: Start date must be before end date
+2025-09-01 13:11:12 error: Error creating leave request: Database error
+2025-09-01 13:11:12 error: Error getting leave request: Leave request not found
+2025-09-01 13:11:12 error: Error getting leave request: Not authorized to view this leave request
+2025-09-01 13:11:12 error: Error getting employee leave requests: Database error
+2025-09-01 13:11:12 error: Error getting pending leave requests: Only managers can view pending leave requests
+2025-09-01 13:11:12 error: Error approving leave request: Leave request not found
+2025-09-01 13:11:12 error: Error approving leave request: Not authorized to process this leave request
+2025-09-01 13:11:12 error: Error approving leave request: Only pending requests can be approved
+2025-09-01 13:11:12 error: Error partially approving leave request: Approved dates must be within the original date range
+2025-09-01 13:11:12 debug: User authenticated: emp1 (employee)
+2025-09-01 13:11:12 warn: Authentication failed: No user ID provided
+2025-09-01 13:11:12 warn: Authentication failed: User with ID nonexistent not found
+2025-09-01 13:11:12 error: Authentication error: Test error
+2025-09-01 13:11:12 warn: Authorization failed: User emp1 is not a manager
+2025-09-01 13:11:18 info: Redis client connected
+2025-09-01 13:11:18 info: Connected to Redis successfully
+2025-09-01 13:11:18 info: Server running on port 3000
+2025-09-01 13:11:18 info: Environment: development
